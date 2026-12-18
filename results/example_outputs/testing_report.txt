@@ -1,0 +1,18 @@
+M&M COLOR DETECTION - TESTING REPORT
+=======================================================
+
+Color       Actual      Detected    Error       Accuracy    
+------------------------------------------------------------
+red         8           8           0           100.00%
+orange      9           9           0           100.00%
+yellow      7           7           0           100.00%
+green       10          10          0           100.00%
+blue        5           5           0           100.00%
+------------------------------------------------------------
+
+Actual Total: 39
+Detected Total: 39
+Total Error: 0
+Overall Accuracy: 100.00%
+
+Testing completed successfully.
